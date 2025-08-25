@@ -1,0 +1,5 @@
+# Expense Tracker - No external dependencies required
+# This application uses only Python standard library modules:
+# - csv: For reading and writing CSV files
+# - os: For file system operations
+# - datetime: For date handling
